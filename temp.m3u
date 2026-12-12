@@ -24,3 +24,6 @@ https://vip.dytt-cine.com/20251029/60381_c0938456/index.m3u8
 https://super.ffzy-online6.com/20260828/39759_d2cec4ae/index.m3u8
 #EXTINF: -1,大圣归来
 https://yzzy.play-cdn17.com/20230728/13446_949dd102/index.m3u8
+#EXTM3U
+#EXTINF:-1 tvg-id="cctv-lionking" tvg-name="狮子王"tvg-logo="https://p5.img.cctvpic.com/fmspic/2016/04/05/c2e7e767f3144bed959ef20b8b961fe5-2171.jpg" group-title="电影",狮子王（央视网）
+https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/c2e7e767f3144bed959ef20b8b961fe5/main.m3u8?maxbr=2048
